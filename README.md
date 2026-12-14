@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/1495562291.svg)](https://doi.org/10.5281/zenodo.25201498)
+
 # public_libraries_ai
 
 Idea is to enable public libraries to share autonomous access to the best AI models to end users-civilians.
