@@ -6,7 +6,7 @@ Traditionally public libraries were build and controlled by states. Currently AI
 
 Role of public libraries: collect data/knowledge and train AI models. Maintain local server infrastructure. States can supply hardware and assist public libraries to get access to data necessary to train AI models. States can share AI models between each other. 
 
-Pros of the approach: Historical role of libraries remains, end-users have choice other than commercial agreements to access AI models (commercial terms / public library terms). AI models control by commercial companies remains limited, historically proportional.   
+Pros of the approach: Historical role of libraries remains, end-users have choice other than commercial agreements to access AI models (commercial terms / public library terms). AI models control by commercial companies remains limited, historically proportional. Users without balance on their mobile devices, or with mobile devices without enabled mobile data can still access AI. 
 
 
 Author & Origin
